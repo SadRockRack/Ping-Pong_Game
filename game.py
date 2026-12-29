@@ -26,6 +26,12 @@ clock = time.Clock()
 FPS = 60
 
 #create ball and paddles
-ball = GameSprite('tennis_ball.png', 200, 200, 4, 50, 50)
-racket1 = GameSprite('racket.png', 30, 200, 4, 50, 150)
-racket2 = GameSprite('racket.png', 5200, 200, 4, 50, 150)
+ball = GameSprite('image.png', 200, 200, 4, 50, 50)
+racket1 = GameSprite('image(1).png', 30, 200, 4, 50, 150)
+racket2 = GameSprite('image(1).png', 5200, 200, 4, 50, 150)
+
+font.init()
+font.init()
+font = font.SysFont('Brush Script MT', 35)
+lose1 = font.render('HAHA EZ NOOB', True, (18, 59, 54))
+lose2 = font.render('ez lol', True, (18, 59, 54))
